@@ -1,5 +1,9 @@
 # Raju Giri — Portfolio
 
+**Live:** [raju-giri.vercel.app](https://raju-giri.vercel.app)
+
+![Portfolio hero](docs/screenshot.jpg)
+
 Personal portfolio of **Raju Giri** (aka *Rei Izumi*): software engineer building full-stack apps, SDKs and AI tools.
 
 Built with **React + Vite**, plain CSS and no UI libraries. Deployed on **Vercel**.
