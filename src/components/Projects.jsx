@@ -76,8 +76,8 @@ export default function Projects() {
               <span className="pc-meta mono">02 · AI / ML · Nov 2025 – now</span>
               <a className="badge-dark mono" href="https://puter.com/app/izumi-resumate-1" target="_blank" rel="noopener">Live app <Arrow /></a>
             </div>
-            <div className="big-num">ATS</div>
-            <div className="big-num-note">score plus feedback matched to the job</div>
+            <div className="big-num" style={{ fontSize: 'clamp(52px, 5vw, 76px)' }}>ResuMate</div>
+            <div className="big-num-note">ATS score plus feedback matched to the job</div>
             <h3>AI Resume Analyzer</h3>
             <p className="grow">Upload a resume and the job you want, and Claude scores it for ATS, tone, content, structure and skills, with tips to fix each one. Every analysis is saved so you can track your applications.</p>
             <Chips items={['React', 'TypeScript', 'Puter.js', 'Claude AI']} />
