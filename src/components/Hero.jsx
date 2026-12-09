@@ -60,7 +60,7 @@ export default function Hero() {
             <h1 className="up d1">Software engineer building full-stack apps, SDKs and AI tools</h1>
             <p className="hero-intro up d2">
               I ship working products in TypeScript, React, Node.js, Python and C++, from a hackathon-winning
-              payments SDK for AI agents to an AI resume screener. Final-year B.Tech at REVA University,
+              payments SDK for AI agents to an AI resume analyzer. Final-year B.Tech at REVA University,
               looking for Software Engineering roles.
             </p>
             <div className="hero-ctas up d3">
