@@ -57,10 +57,10 @@ export default function Hero() {
         <div className="wrap hero-row">
           <div className="hero-text">
             <div className="eyebrow mono up">{profile.role} · {profile.location}</div>
-            <h1 className="up d1">Software engineer building full-stack apps, SDKs and AI tools</h1>
+            <h1 className="up d1">I build developer tools and AI-powered web apps in TypeScript.</h1>
             <p className="hero-intro up d2">
-              I ship working products in TypeScript, React, Node.js, Python and C++, from a hackathon-winning
-              payments SDK for AI agents to an AI resume analyzer. Final-year B.Tech at REVA University,
+              Most recently: SwyftPay, an SDK that lets AI agents pay for APIs on their own. It won the
+              Agent-X Hackathon 2025, out of 30 teams. I work across React, Node.js and Python, and I'm
               looking for Software Engineering roles.
             </p>
             <div className="hero-ctas up d3">
@@ -92,10 +92,10 @@ export default function Hero() {
       <section className="statement section-pad">
         <p className="reveal">
           <span className="w">I like building software that ships: </span>
-          <span className="w hl">SDKs for autonomous AI agents</span>
-          <span className="w w2">, full-stack web apps with real users in mind, and </span>
-          <span className="w w2 hl">AI tools that save people time</span>
-          <span className="w w3">. On the side, C++ for games and robots.</span>
+          <span className="w hl">SDKs for AI agents</span>
+          <span className="w w2"> and </span>
+          <span className="w w2 hl">web apps people actually use</span>
+          <span className="w w3">.</span>
         </p>
       </section>
     </>

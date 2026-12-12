@@ -4,7 +4,7 @@
 export const profile = {
   name: 'Raju Giri',
   nickname: 'Rei Izumi',
-  role: 'Software Engineer',
+  role: 'Full-stack Software Engineer',
   location: 'Bengaluru',
   email: 'rajugiri0292@gmail.com',
   links: {
@@ -19,10 +19,10 @@ export const WEB3FORMS_KEY =
   import.meta.env.VITE_WEB3FORMS_KEY || '671d3232-1830-4bf1-85b8-b1ede32f6cfe'
 
 export const stats = [
-  { value: '1st', label: 'Agent-X Hackathon 2025 winner with SwyftPay' },
-  { value: '92', label: 'passing tests shipped under live Algorand TestNet' },
-  { value: '150+', label: 'participants at Circuit Craft 2025, a hackathon I organised' },
-  { value: '4', label: 'languages: English, Hindi, Kannada, Japanese' },
+  { value: '1st', label: 'Agent-X Hackathon 2025, out of 30 teams. Judges picked SwyftPay for its idea of AI agents handling subscription payments, and for our presentation.' },
+  { value: '92', label: 'automated tests across 9 suites, 19 of them on spend policy. 7 make real payments on Algorand TestNet.' },
+  { value: '150+', label: 'participants at Circuit Craft 2025, a 14-hour hackathon I organised and found sponsors for.' },
+  { value: '2', label: 'projects live today: ResuMate and this portfolio. Try them yourself.' },
 ]
 
 export const ticker = [
