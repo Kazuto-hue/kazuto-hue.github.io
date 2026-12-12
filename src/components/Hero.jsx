@@ -59,9 +59,10 @@ export default function Hero() {
             <div className="eyebrow mono up">{profile.role} · {profile.location}</div>
             <h1 className="up d1">I build developer tools and AI-powered web apps in TypeScript.</h1>
             <p className="hero-intro up d2">
-              My team's SwyftPay, an SDK that lets AI agents pay for APIs on their own, won the Agent-X
-              Hackathon 2025 out of 30 teams. I work across React, Node.js and Python, and I'm looking
-              for Software Engineering roles.
+              I ship working products in TypeScript, React, Node.js and Python, from SwyftPay, my team's
+              payments SDK for AI agents that won Agent-X 2025 out of 30 teams, to ResuMate, an AI resume
+              analyzer I built solo. Final-year B.Tech at REVA University, looking for Software
+              Engineering roles.
             </p>
             <div className="hero-ctas up d3">
               <a href="#work" className="btn btn-lg">See my work <Arrow /></a>
