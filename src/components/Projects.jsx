@@ -148,10 +148,10 @@ export default function Projects() {
           <article className="pc feature reveal">
             <div className="feature-glow" aria-hidden="true" />
             <div className="pc-top" style={{ position: 'relative' }}>
-              <span className="pc-meta mono">01 · 2025 · team of 4</span>
+              <span className="pc-meta mono">01 · 2026 · Agent-X · team of 4</span>
               <div className="badges">
                 <Status is="shipped" />
-                <span className="badge mono">★ Agent-X Hackathon winner</span>
+                <span className="badge mono">★ InnovateX 4.0 winner</span>
               </div>
             </div>
             <div className="feature-body">

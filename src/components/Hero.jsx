@@ -5,7 +5,7 @@ function PlayerCard() {
   return (
     <div className="card-col up d2">
       <div className="card-stage">
-        <div className="chip mono c1"><Star size={12} />Agent-X Hackathon winner</div>
+        <div className="chip mono c1"><Star size={12} />InnovateX 4.0 winner</div>
         <div className="chip mono c2"><span className="dot live" />92 tests passing</div>
         <div className="chip mono c3"><span style={{ color: 'var(--accent)' }}>&lt;/&gt;</span>TypeScript · React · Node</div>
 
@@ -60,7 +60,7 @@ export default function Hero() {
             <h1 className="up d1">I build developer tools and AI-powered web apps in TypeScript.</h1>
             <p className="hero-intro up d2">
               I ship working products in TypeScript, React, Node.js and Python, from SwyftPay, my team's
-              payments SDK for AI agents that won Agent-X 2025 out of 30 teams, to ResuMate, an AI resume
+              payments SDK for AI agents that won InnovateX 4.0 out of 30 teams, to ResuMate, an AI resume
               analyzer I built solo. Final-year B.Tech at REVA University, looking for Software
               Engineering roles.
             </p>
